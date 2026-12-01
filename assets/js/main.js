@@ -60,6 +60,5 @@ function close(){$("modal").classList.remove("open");document.body.style.overflo
 $("cl").onclick=close;$("modal").onclick=e=>{if(e.target===$("modal"))close()};
 const sx=d=>show((sh+d+G(P[cur]).length)%G(P[cur]).length);
 $("sl").onclick=()=>sx(-1);$("sr").onclick=()=>sx(1);
-$("pp").onclick=()=>open((cur+P.length-1)%P.length);$("nn").onclick=()=>open((cur+1)%P.length);
 addEventListener("keydown",e=>{if(!$("modal").classList.contains("open"))return;
 if(e.key==="Escape")close();if(e.key==="ArrowRight")sx(1);if(e.key==="ArrowLeft")sx(-1)});
