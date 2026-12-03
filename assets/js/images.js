@@ -221,5 +221,8 @@ const IM={
  ],
  "ucsk": [
   "assets/images/usecases/svitzer/ucsk-01.jpg"
+ ],
+ "ucsl": [
+  "assets/images/usecases/svitzer/ucsl-01.jpg"
  ]
 };
