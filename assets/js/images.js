@@ -165,22 +165,11 @@ const IM={
   "assets/images/usecases/svitzer/ucs-01.jpg",
   "assets/images/usecases/svitzer/ucs-02.jpg",
   "assets/images/usecases/svitzer/ucs-03.jpg",
-  "assets/images/usecases/svitzer/ucs-04.jpg",
-  "assets/images/usecases/svitzer/ucs-05.jpg",
-  "assets/images/usecases/svitzer/ucs-05.jpg"
+  "assets/images/usecases/svitzer/ucs-04.jpg"
  ],
  "ucsd": [
   "assets/images/usecases/svitzer/ucsd-01.jpg",
-  "assets/images/usecases/svitzer/ucsd-02.jpg",
-  "assets/images/usecases/svitzer/ucsd-03.jpg"
- ],
- "ucse": [
-  "assets/images/usecases/svitzer/ucse-01.jpg",
-  "assets/images/usecases/svitzer/ucse-02.jpg"
- ],
- "ucsf": [
-  "assets/images/usecases/svitzer/ucsf-01.jpg",
-  "assets/images/usecases/svitzer/ucsf-02.jpg"
+  "assets/images/usecases/svitzer/ucsd-02.jpg"
  ],
  "ucp": [
   "assets/images/usecases/shared/ucp-01.jpg"
