@@ -184,9 +184,6 @@ const IM={
  "ucwy": [
   "assets/images/usecases/wolters-kluwer/ucwy-01.jpg"
  ],
- "ucwz": [
-  "assets/images/usecases/wolters-kluwer/ucwz-01.jpg"
- ],
  "ucwq": [
   "assets/images/usecases/wolters-kluwer/ucwq-01.jpg"
  ],
