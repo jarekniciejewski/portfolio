@@ -223,7 +223,8 @@ const IM={
  "ucwc": [
   "assets/images/usecases/wolters-kluwer/ucwc-01.jpg",
   "assets/images/usecases/wolters-kluwer/ucwc-02.jpg",
-  "assets/images/usecases/wolters-kluwer/ucwc-03.jpg"
+  "assets/images/usecases/wolters-kluwer/ucwc-03.jpg",
+  "assets/images/usecases/wolters-kluwer/ucwc-04.jpg"
  ],
  "ucwdash": [
   "assets/images/usecases/wolters-kluwer/ucwdash-01.jpg"
