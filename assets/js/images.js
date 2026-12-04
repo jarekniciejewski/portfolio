@@ -143,6 +143,7 @@ const IM={
   "assets/images/usecases/wolters-kluwer/ucw-02.jpg",
   "assets/images/usecases/wolters-kluwer/ucw-03.jpg",
   "assets/images/usecases/wolters-kluwer/ucw-04.jpg",
+  "assets/images/usecases/wolters-kluwer/ucw-05.jpg",
   "assets/images/usecases/wolters-kluwer/ucw-05.jpg"
  ],
  "ucwt": [
@@ -228,5 +229,11 @@ const IM={
   "assets/images/usecases/svitzer/ucsm-02.jpg",
   "assets/images/usecases/svitzer/ucsm-03.jpg",
   "assets/images/usecases/svitzer/ucsm-04.jpg"
+ ],
+ "ucwb": [
+  "assets/images/usecases/wolters-kluwer/ucwb-01.jpg",
+  "assets/images/usecases/wolters-kluwer/ucwb-02.jpg",
+  "assets/images/usecases/wolters-kluwer/ucwb-03.jpg",
+  "assets/images/usecases/wolters-kluwer/ucwb-04.jpg"
  ]
 };
