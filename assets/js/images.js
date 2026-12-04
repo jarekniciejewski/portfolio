@@ -133,10 +133,7 @@ const IM={
   "assets/images/usecases/equinix/uc4d-01.jpg"
  ],
  "ucws": [
-  "assets/images/usecases/wolters-kluwer/ucws-01.jpg",
-  "assets/images/usecases/wolters-kluwer/ucws-02.jpg",
-  "assets/images/usecases/wolters-kluwer/ucws-03.jpg",
-  "assets/images/usecases/wolters-kluwer/ucws-04.jpg"
+  "assets/images/usecases/wolters-kluwer/ucws-01.jpg"
  ],
  "ucw": [
   "assets/images/usecases/wolters-kluwer/ucw-01.jpg",
@@ -227,5 +224,8 @@ const IM={
   "assets/images/usecases/wolters-kluwer/ucwc-01.jpg",
   "assets/images/usecases/wolters-kluwer/ucwc-02.jpg",
   "assets/images/usecases/wolters-kluwer/ucwc-03.jpg"
+ ],
+ "ucwdash": [
+  "assets/images/usecases/wolters-kluwer/ucwdash-01.jpg"
  ]
 };
