@@ -227,5 +227,8 @@ const IM={
  ],
  "ucwdash": [
   "assets/images/usecases/wolters-kluwer/ucwdash-01.jpg"
+ ],
+ "ucwdoc": [
+  "assets/images/usecases/wolters-kluwer/ucwdoc-01.jpg"
  ]
 };
