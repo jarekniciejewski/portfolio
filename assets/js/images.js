@@ -116,6 +116,7 @@ const IM={
   "assets/images/usecases/aris-global/uc3-07.jpg",
   "assets/images/usecases/aris-global/uc3-08.jpg",
   "assets/images/usecases/aris-global/uc3-09.jpg",
+  "assets/images/usecases/aris-global/uc3-10.jpg",
   "assets/images/usecases/aris-global/uc3-10.jpg"
  ],
  "uc3w": [
@@ -231,5 +232,9 @@ const IM={
  ],
  "ucwdoc": [
   "assets/images/usecases/wolters-kluwer/ucwdoc-01.jpg"
+ ],
+ "uc3q": [
+  "assets/images/usecases/aris-global/uc3q-01.jpg",
+  "assets/images/usecases/aris-global/uc3q-02.jpg"
  ]
 };
