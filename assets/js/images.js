@@ -235,6 +235,7 @@ const IM={
  ],
  "uc3q": [
   "assets/images/usecases/aris-global/uc3q-01.jpg",
-  "assets/images/usecases/aris-global/uc3q-02.jpg"
+  "assets/images/usecases/aris-global/uc3q-02.jpg",
+  "assets/images/usecases/aris-global/uc3q-03.jpg"
  ]
 };
